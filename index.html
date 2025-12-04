@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stavarache Matei</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header>
+        <h1><i><b>Stavarache MATEI</b></i></h1>
+    </header>
+<p class="email"><u>stavarache.vi.matei@student.utcluj.ro</u></p>
+<main>
+       
+<section>
+            <h2 id="titlu">Specificatii tehnice ale statiei principale de lucru</h2>
+            <table class="specs-table">
+                <thead>
+                    <tr>
+                        <th>Denumire componente</th>
+                        <th>Producător</th>
+                        <th>Parametri</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Procesor</td>
+                        <td>Intel</td>
+                        <td>i5-12400 F</td>
+                    </tr>
+                    <tr>
+                        <td>RAM</td>
+                        <td>Corsair</td>
+                        <td>16 GB</td>
+                    </tr>
+		    <tr>
+                        <td>Memorie</td>
+                        <td>Samsung SSD</td>
+                        <td>970 Evo Plus</td>
+                    </tr>
+		    <tr>
+                        <td>Placa Grafica</td>
+                        <td>Nvidia</td>
+                        <td>RTX 3060 Ti</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+ <section id="reteaua">
+            <h2>Structura retelei personale si accesul la internet</h2>
+            <img src="retea.jpg" alt="Diagrama rețelei" class="diagram-image">
+
+            <h2>Caracteristicile conexiunii la retea</h2>
+            <ul class="characteristics">
+                <li>Adresa MAC: D8-5E-D3-9B-4B-AE</li>
+                <li>Adresa IP: 192.168.1.133</li>
+                <li>Debit la download: 93.15 Mbs</li>
+                <li>Debit la upload: 91.90 Mbs</li>
+            </ul>
+        </section>
+        
+        <section id="monitorizare">
+            <h2>Utilizarea resurselor (slideshow)</h2>
+            <div class="slideshow-container">
+                <div id="slideshow">
+                    <img src="img1.png" alt="img1" class="slide-image">
+                    <img src="img2.png" alt="img2" class="slide-image" style="display:none;">
+                    <img src="img3.png" alt="img3" class="slide-image" style="display:none;">
+                </div>
+                <div class="slide-dots">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </section>
+
+        
+     </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
